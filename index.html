@@ -185,10 +185,11 @@ footer a:hover{color:var(--accent)}
     <div class="projects">
 
       <article class="proj">
-        <div class="top"><span class="folder"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span><span class="icons"><a href="https://github.com/Akhil2223" target="_blank" rel="noopener" aria-label="GitHub profile"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg></a></span></div>
-        <h3>Industrial Monitoring RTOS</h3>
-        <p>Multi-sensor monitor on the NUCLEO-L476RG. Five FreeRTOS tasks share data over queues and event groups, log through a mutex-guarded UART, and drive LEDs, a buzzer and a relay for alarms and shutdown.</p>
-        <div class="tags"><span>STM32</span><span>FreeRTOS</span><span>ADC</span><span>C</span></div>
+        <div class="top"><span class="folder"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span><span class="icons"><a href="https://github.com/Akhil2223/stm32-low-power-intrusion-node" target="_blank" rel="noopener" aria-label="Intrusion node on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0012 .5z"/></svg></a></span></div>
+        <h3>Low-Power Intrusion Node</h3>
+        <p>FreeRTOS security node on the NUCLEO-L476RG: door, laser tripwire and tamper sensors feed an alarm state machine with an entry delay. Sleeps in STOP2 between events, arms and disarms from an IR remote I decoded by hand, and a task-supervised watchdog recovers from hangs.</p>
+        <span class="metric">19.3 <span style="text-transform:none">mA</span> → under 10 <span style="text-transform:none">µA</span> idle</span>
+        <div class="tags"><span>STM32</span><span>FreeRTOS</span><span>Low power</span><span>C</span></div>
       </article>
 
       <article class="proj">
@@ -247,7 +248,7 @@ footer a:hover{color:var(--accent)}
         <div class="tl-head"><h3>M.S. Computer Engineering</h3><span class="tl-date">Aug 2024 – May 2026</span></div>
         <span class="tl-org">Florida Institute of Technology</span>
         <ul>
-          <li>Focus on real-time embedded systems; built the FreeRTOS monitoring system and the 6-DOF pose tracking pipeline here.</li>
+          <li>Focus on real-time embedded systems; built the 6-DOF pose tracking pipeline here.</li>
         </ul>
       </li>
       <li>
